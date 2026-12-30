@@ -2,6 +2,7 @@
 
 **20261230**
 
+- Penambahan method `satusehat_encounter_set`
 - Penambahan `payor_cd`, `cob_cd`, `nomor_kartu_t`, `bayi_lahir_status_cd`, `apgar` dan `persalinan` pada contoh response `get_claim_data`
 
 **20260623**
