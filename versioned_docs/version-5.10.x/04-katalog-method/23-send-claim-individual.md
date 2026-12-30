@@ -10,7 +10,7 @@ Method ini digunakan untuk mengirimkan data-data klaim dari RS ke Center (Data C
     "method": "send_claim_individual"
   },
   "data": {
-    "nomor_sep": "0001R0016120666662"
+    "nomor_sep": "000R222TEST"
   }
 }
 ```
@@ -20,8 +20,18 @@ Method ini digunakan untuk mengirimkan data-data klaim dari RS ke Center (Data C
 ```json
 {
   "metadata": {
-    "code": 200,
-    "message": "Ok"
+      "code": 200,
+      "message": "Ok"
+  },
+  "response": {
+      "data": [
+          {
+              "nomor_sep": "000R222TEST",
+              "tgl_pulang": "2025-08-22 09:55:00",
+              "kemkes_dc_status": "sent",
+              "bpjs_dc_status": "sent"
+          }
+      ]
   }
 }
 ```
