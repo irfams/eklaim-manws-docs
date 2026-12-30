@@ -33,20 +33,23 @@
       "mdc_description": "Diseases and Disorders of the Musculoskeletal System and Connective Tissue",
       "drg_code": "1807119",
       "drg_description": "Hip Revision Proc.",
-      "script_version": "1.0.32",
-      "logic_version": "0.2.1822.202605131520",
+      "script_version": "1.0.33",
+      "logic_version": "0.2.1831.202606291712",
       "cost_weight": "5.14",
+      "kris_cost_weight": "0.08746979616924686",
       "sub_acute_weight": "0.00",
       "chronic_weight": "0.00",
       "nbr": "8037060",
-      "total_cost_weight": "5.14",
-      "total_tarif": "41310488",
+      "total_cost_weight": "5.2274697961692",
+      "total_tarif": "42013488",
       "topup_options": [
           {
               "code": "13031",
               "description": "Hip Implant",
               "type": "prosthesis",
-              "cost_weight": "1.97019644"
+              "qty": "1",
+              "cost_weight": "1.97019644",
+              "tariff": "15834587"
           }
       ],
       "status_cd": "normal"
@@ -59,22 +62,24 @@
 ```json
 {
   "metadata": {
-    "code": 200,
-    "message": "Ok"
+      "code": 200,
+      "message": "Ok"
   },
   "response_idrg": {
-    "mdc_number": "36",
-    "mdc_description": "Ungroupable or Unrelated",
-    "drg_code": "3600019",
-    "drg_description": "Unrelated OR Procedures",
-    "script_version": "1.0.29",
-    "logic_version": "0.2.1747.202510161025",
-    "cost_weight": "0.00",
-    "sub_acute_weight": "0.00",
-    "chronic_weight": "0.00",
-    "total_cost_weight": "0",
-    "nbr": "8037060",
-    "status_cd": "normal"
+      "mdc_number": "36",
+      "mdc_description": "Ungroupable or Unrelated",
+      "drg_code": "3600019",
+      "drg_description": "Unrelated OR Procedures",
+      "script_version": "1.0.33",
+      "logic_version": "0.2.1831.202606291712",
+      "cost_weight": "0.00",
+      "kris_cost_weight": "0.000000000000000",
+      "sub_acute_weight": "0.00",
+      "chronic_weight": "0.00",
+      "nbr": "8037060",
+      "total_cost_weight": "0",
+      "total_tarif": "0",
+      "status_cd": "normal"
   }
 }
 ```

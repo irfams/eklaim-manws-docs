@@ -1,5 +1,20 @@
 # X. CHANGELOG
 
+**20261230**
+
+- Penambahan method `satusehat_encounter_set`
+- Penambahan `payor_cd`, `cob_cd`, `nomor_kartu_t`, `bayi_lahir_status_cd`, `apgar` dan `persalinan` pada contoh response `get_claim_data`
+
+**20260623**
+
+- Reset topup webservice dengan '#'
+- Adjusted Cost Weight dengan KRIS
+- Tambahan `kris_cost_weight`, serta `qty` dan `tariff` pada top up di response grouper iDRG
+- Contoh response error `E2110` (kode topup tidak sesuai) pada grouper iDRG `stage 2`
+- Response `send_claim_individual` menampilkan status kirim `kemkes_dc_status` dan `bpjs_dc_status`
+- Pembaruan struktur response `get_claim_data`
+- Penambahan kode error `E2101` dan `E2110` pada daftar error
+
 **20260403**
 
 - Penambahan `stage 2` pada method `grouper` iDRG

@@ -72,3 +72,5 @@ Berikut adalah daftar kode error yang mungkin muncul dalam response Web Service:
 | 66  | E2065 | Error: Kelas 3 tidak diperkenankan naik kelas.                                 |
 | 67  | E2066 | Error: Gagal final. Pasien dengan TB belum ada validasi SITB.                  |
 | 68  | E2099 | Error tidak diketahui                                                          |
+| 69  | E2101 | Error: IM tidak berlaku.                                                       |
+| 70  | E2110 | Error: Kode topup tidak sesuai.                                                |
