@@ -91,6 +91,60 @@
           "nomor_kartu": "00055555",
           "payor_id": "3",
           "payor_nm": "JKN",
+          "payor_cd": "JKN",
+          "cob_cd": "0001",
+          "nomor_kartu_t": "nik",
+          "bayi_lahir_status_cd": 1,
+          "apgar": {
+              "menit_1": {
+                  "appearance": 1,
+                  "pulse": 2,
+                  "grimace": 1,
+                  "activity": 1,
+                  "respiration": 1
+              },
+              "menit_5": {
+                  "appearance": 2,
+                  "pulse": 2,
+                  "grimace": 2,
+                  "activity": 2,
+                  "respiration": 2
+              }
+          },
+          "persalinan": {
+              "usia_kehamilan": "22",
+              "gravida": "2",
+              "partus": "4",
+              "abortus": "2",
+              "onset_kontraksi": "induksi",
+              "delivery": [
+                  {
+                      "delivery_sequence": "1",
+                      "delivery_method": "vaginal",
+                      "delivery_dttm": "2023-01-21 17:01:33",
+                      "letak_janin": "kepala",
+                      "kondisi": "livebirth",
+                      "use_manual": "1",
+                      "use_forcep": "0",
+                      "use_vacuum": "1",
+                      "shk_spesimen_ambil": "ya",
+                      "shk_lokasi": "tumit",
+                      "shk_spesimen_dttm": "2023-11-21 18:11:33"
+                  },
+                  {
+                      "delivery_sequence": "2",
+                      "delivery_method": "vaginal",
+                      "delivery_dttm": "2023-01-21 17:03:49",
+                      "letak_janin": "lintang",
+                      "kondisi": "livebirth",
+                      "use_manual": "1",
+                      "use_forcep": "0",
+                      "use_vacuum": "0",
+                      "shk_spesimen_ambil": "tidak",
+                      "shk_alasan": "akses-sulit"
+                  }
+              ]
+          },
           "coder_nm": "INACBGS",
           "coder_nik": "00001",
           "patient_id": "2",

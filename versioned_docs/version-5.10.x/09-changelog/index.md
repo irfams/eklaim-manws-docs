@@ -1,5 +1,9 @@
 # X. CHANGELOG
 
+**20261230**
+
+- Penambahan `payor_cd`, `cob_cd`, `nomor_kartu_t`, `bayi_lahir_status_cd`, `apgar` dan `persalinan` pada contoh response `get_claim_data`
+
 **20260623**
 
 - Reset topup webservice dengan '#'
